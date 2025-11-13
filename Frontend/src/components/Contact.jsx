@@ -22,7 +22,7 @@ function Contact() {
   return (
     <>
       <div className="flex h-screen items-center justify-center bg-gray-50">
-        <div className="w-[400px] border-[2px] border-gray-200 shadow-md rounded-md bg-white p-6">
+        <div className="w-[400px] border-2 border-gray-200 shadow-md rounded-md bg-white p-6">
           <h3 className="font-bold text-xl mb-5 text-center">Contact Us</h3>
 
           <form onSubmit={handleSubmit(onSubmit)}>

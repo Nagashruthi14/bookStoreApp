@@ -42,7 +42,7 @@ function Banner() {
             {/* <div className="validator-hint hidden">Enter valid email address</div> */}
           </div>
           <button className="btn btn-active btn-secondary mt-6 mb-12">
-            Secondary
+            Get Started
           </button>
         </div>
         <div className="order-1 max-w-500 md:w-1/2 mx-12  md:mx-32 md: mt-12">
